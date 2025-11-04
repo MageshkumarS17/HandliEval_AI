@@ -1,0 +1,10 @@
+streamlit
+opencv-python-headless
+Pillow
+pymupdf
+numpy
+scikit-learn
+paddleocr
+sentence-transformers
+torch   # optional: needed by some OCR/transformer models; install only if you have GPU or time
+openai
